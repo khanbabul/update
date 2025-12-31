@@ -1,0 +1,20 @@
+@font-face {
+        font-family: 'babulFont';
+        src: url(../font/Babul-Regular.ttf);
+    }
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'babulFont';
+}
+
+.carousel-item img{
+    width: 100%;
+    height: 90vh;
+}
+
+.nav-item .last-item-nav{
+    margin-right: 5px;
+}
